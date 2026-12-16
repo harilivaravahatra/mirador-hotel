@@ -1,0 +1,17 @@
+SITE MIRA D'OR — déploiement gratuit sur Cloudflare Pages
+==========================================================
+1. Créez un compte gratuit sur https://dash.cloudflare.com
+2. Menu "Workers & Pages" > "Create" > "Pages" > "Upload assets" (téléverser directement)
+3. Nommez le projet (ex: mirador-hotel), glissez-déposez le CONTENU de ce dossier
+   (index.html, assets/, _headers, robots.txt) puis "Deploy".
+4. Votre site est en ligne sur  https://mirador-hotel.pages.dev
+   (domaine perso plus tard : onglet "Custom domains").
+
+À PERSONNALISER (fichier assets/js/config.js)
+- rates    : vos vrais tarifs par nuit (actuellement des valeurs INDICATIVES à remplacer)
+- email    : votre adresse de réservation (sinon le bouton e-mail reste masqué)
+- whatsapp : numéro WhatsApp qui reçoit les demandes (actuellement celui de la gérante)
+
+LOGO : remplacez assets/logo.svg par votre logo (même nom de fichier).
+       Si c'est un PNG, mettez-le dans assets/ et changez "logo.svg" en "logo.png" dans index.html (2 endroits).
+PHOTOS : remplacez les fichiers de assets/img/ en gardant les mêmes noms.
